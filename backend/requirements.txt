@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-dotenv
+psycopg2-binary  # для PostgreSQL
+# или: sqlite3 (если хочешь начать с SQLite — скажи, и я подскажу)
